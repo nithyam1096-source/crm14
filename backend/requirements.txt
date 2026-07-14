@@ -1,0 +1,33 @@
+# HealthCRM Pro - Backend Dependencies
+# Compatible with Python 3.12+ / 3.14
+
+# --- Core Framework ---
+fastapi
+uvicorn[standard]
+python-multipart
+
+# --- Database ---
+sqlalchemy>=2.0.30
+alembic
+# SQLite used by default (no extra driver needed)
+# For PostgreSQL: pip install psycopg[binary]
+# For MySQL: pip install pymysql
+
+# --- Authentication ---
+PyJWT
+bcrypt
+
+# --- Validation ---
+pydantic[email]
+
+# --- AI / LLM ---
+groq
+langgraph
+
+# --- Utilities ---
+python-dotenv
+httpx
+
+# --- Testing ---
+pytest
+pytest-asyncio
